@@ -1,0 +1,20 @@
+[
+  {
+    "timestamp": "2026-12-20T00:18:37.487Z",
+    "datasetVersion": "Update 45: Tau + WFCD Full Mod Snapshot",
+    "contentHash": "37f6401ec66cee35",
+    "sourceRevision": "baseline-wfcd-u45",
+    "modCatalogCount": 1553,
+    "curatedModCount": 128,
+    "weaponCount": 608,
+    "added": 0,
+    "modified": 0,
+    "removed": 0,
+    "renamed": 0,
+    "newCatalogOnly": 0,
+    "rejected": 0,
+    "sampleAdded": [],
+    "sampleRenamed": [],
+    "note": "Baseline snapshot upgraded to SHA-256 verified schema v2 (no upstream changes applied)."
+  }
+]

@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 2,
+  "datasetVersion": "Update 45: Tau + WFCD Full Mod Snapshot",
+  "lastUpdated": "2026-12-20T00:18:37.487Z",
+  "lastChecked": "2026-12-20T00:18:37.487Z",
+  "contentHash": "37f6401ec66cee35be40ed658d4b217020c8ad9c80d1cf8d8244bea696c77c90",
+  "sourceRevision": "baseline-wfcd-u45",
+  "sourceUrl": "https://api.warframestat.us/mods/",
+  "modCatalogCount": 1553,
+  "curatedModCount": 128,
+  "weaponCount": 608,
+  "upstreamRawModCount": 1809,
+  "upstreamWeaponCount": 644,
+  "skippedFlawedVariants": 0,
+  "curatedOnlyModsCount": 33,
+  "validationStatus": "validated",
+  "lastDiffSummary": {
+    "added": 0,
+    "modified": 0,
+    "removed": 0,
+    "renamed": 0,
+    "newCatalogOnly": 0,
+    "rejected": 0
+  },
+  "sources": [
+    {
+      "name": "WFCD / warframe-items (GitHub & api.warframestat.us)",
+      "license": "MIT License (community maintained)",
+      "url": "https://github.com/WFCD/warframe-items",
+      "provides": "Comprehensive Warframe mod records (standard, Warframe, Augment, Stance, Aura, Exilus, Companion, Archwing, Railjack, Set, Archon, Galvanized, Corrupted, Nightmare)."
+    },
+    {
+      "name": "Official Warframe Patch Notes (Update 45: Tau & Hotfix 45.0.2)",
+      "license": "Digital Extremes game documentation",
+      "url": "https://www.warframe.com/en/patch-notes/pc/45-0-0",
+      "provides": "Audited Update 45: Tau mods, Conditioning mods, Caustic rename aliases, and build-calculator stats."
+    },
+    {
+      "name": "Warframe Wiki (wiki.warframe.com)",
+      "license": "CC BY-SA / Community Wiki",
+      "url": "https://wiki.warframe.com/",
+      "provides": "Reference links and verified mod card artwork URLs (loaded directly in browser with graceful offline fallback)."
+    }
+  ],
+  "limitations": [
+    "The 128 curated mods in src/data/mods.ts power full mathematical DPS/status simulation inside the Weapon Optimizer; all 1553 unique WFCD mods in src/data/modsCatalog.json (plus 33 curated-only Update 45 mods) are searchable and filterable in the Database.",
+    "External mod artwork URLs are referenced only where previously verified and degrade cleanly to text cards if offline or blocked by a browser extension.",
+    "Local Tesseract.js OCR processes screenshots strictly in the browser; on the very first scan it fetches its open-source engine and English language model (~10–15 MB) from jsDelivr CDN and caches them locally.",
+    "This tool is an unofficial fan utility and is not affiliated with or endorsed by Digital Extremes."
+  ]
+}
