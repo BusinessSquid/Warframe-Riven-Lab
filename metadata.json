@@ -1,0 +1,6 @@
+{
+  "name": "Warframe Riven Lab",
+  "description": "Advanced Warframe weapon optimization, Riven screenshot recognition, mathematical damage calculator, and Arsenal-style build recommender.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

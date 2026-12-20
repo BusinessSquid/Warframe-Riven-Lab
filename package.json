@@ -1,0 +1,37 @@
+{
+  "name": "react-example",
+  "private": true,
+  "version": "0.0.0",
+  "type": "module",
+  "scripts": {
+    "dev": "vite --port 3000 --host 0.0.0.0",
+    "build": "vite build",
+    "preview": "vite preview",
+    "clean": "rm -rf dist",
+    "lint": "tsc --noEmit",
+    "test": "tsx --test src/engine/engine.test.ts src/engine/combatMechanics.test.ts src/engine/advancedMechanics.test.ts src/engine/rivenBuildAdvisor.test.ts src/engine/dataPipeline.test.ts src/utils/rivenOcr.test.ts src/utils/ocrRegression.test.ts src/utils/routing.test.ts && node --test scripts/data-pipeline.test.mjs",
+    "validate:data": "node scripts/validate-data.mjs",
+    "audit:artwork": "node scripts/audit-mod-artwork.mjs",
+    "update:data": "node scripts/update-game-data.mjs",
+    "update:data:dry": "node scripts/update-game-data.mjs --dry-run"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.3.3",
+    "@vitejs/plugin-react": "^6.1.1",
+    "lucide-react": "^0.546.0",
+    "react": "^19.0.1",
+    "react-dom": "^19.0.1",
+    "tesseract.js": "^7.0.0",
+    "vite": "^8.3.0"
+  },
+  "devDependencies": {
+    "@types/node": "^22.14.0",
+    "@types/react": "^19.3.0",
+    "@types/react-dom": "^19.3.0",
+    "autoprefixer": "^10.4.21",
+    "esbuild": "^0.25.0",
+    "tailwindcss": "^4.3.3",
+    "tsx": "^4.21.0",
+    "typescript": "^7.0.2"
+  }
+}
